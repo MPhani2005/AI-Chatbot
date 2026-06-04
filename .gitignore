@@ -1,0 +1,21 @@
+# API Keys and Secrets
+apikey.env
+.env
+*.env
+
+# Uploaded / Temporary Files
+temp.pdf
+*.pdf
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment folders (if any)
+.venv/
+venv/
+ENV/
+
+# Streamlit config/cache
+.streamlit/
